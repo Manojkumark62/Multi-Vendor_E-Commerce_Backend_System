@@ -1,0 +1,84 @@
+2026-06-10 12:37:28,353 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "F:\Python_Developer\Tasks\Multi-Vendor_E-Commerce_Backend_System\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-06-10 12:37:48,092 | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "F:\Python_Developer\Tasks\Multi-Vendor_E-Commerce_Backend_System\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-06-10 12:42:15,895 | INFO | User registered: manoj@gmail.com
+2026-06-10 12:42:48,981 | INFO | User registered: ashok@gmail.com
+2026-06-10 12:46:27,496 | INFO | User logged in: ashok@gmail.com
+2026-06-10 12:51:44,059 | INFO | User logged in: ashok@gmail.com
+2026-06-10 12:52:28,868 | INFO | User logged in: ashok@gmail.com
+2026-06-10 13:02:48,193 | INFO | User logged in: ashok@gmail.com
+2026-06-10 13:03:05,920 | INFO | User logged in: ashok@gmail.com
+2026-06-10 13:05:15,950 | INFO | User registered: deva@gmail.com
+2026-06-10 13:07:06,192 | INFO | User registered: deva4@gmail.com
+2026-06-10 13:34:08,372 | INFO | User registered: deva8@gmail.com
+2026-06-10 13:38:56,201 | INFO | User registered: deva9@gmail.com
+2026-06-10 13:40:01,052 | INFO | User logged in: ashok@gmail.com
+2026-06-10 14:18:49,655 | INFO | User registered: mani@gmail.com
+2026-06-10 14:19:21,834 | INFO | User logged in: mani@gmail.com
+2026-06-10 14:35:40,222 | INFO | Password changed for user id: 7
+2026-06-10 14:37:51,064 | INFO | Password reset requested: mani@gmail.com
+2026-06-10 14:44:51,429 | INFO | Password reset requested: mani@gmail.com
+2026-06-10 14:45:10,543 | INFO | Password reset completed: mani@gmail.com
+2026-06-10 15:25:23,686 | INFO | User registered: manoj@gmail.com
+2026-06-10 15:48:45,236 | INFO | Password changed for user id: 1
+2026-06-10 15:49:11,302 | INFO | Password reset requested: manoj@gmail.com
+2026-06-10 15:49:40,349 | INFO | Password reset completed: manoj@gmail.com
+2026-06-10 15:50:54,196 | INFO | User registered: ashok@gmail.com
+2026-06-10 17:18:58,310 | INFO | User registered: deva@universe.com
+2026-06-10 17:21:12,676 | INFO | Password changed for user id: 1
+2026-06-10 17:21:30,574 | INFO | Password reset requested: deva@universe.com
+2026-06-10 17:24:29,014 | INFO | Password reset requested: deva@universe.com
+2026-06-10 17:24:52,310 | INFO | Password reset completed: deva@universe.com
+2026-06-10 17:37:43,073 | INFO | User registered: devi@gmail.com
+2026-06-10 18:59:59,585 | INFO | User registered: sunny@gmail.com
+2026-06-11 07:25:01,726 | INFO | User registered: deva@universe.com
+2026-06-11 07:27:25,054 | INFO | User registered: devi@universe.com
+2026-06-11 07:30:18,347 | INFO | Password changed for user id: 1
+2026-06-11 07:30:43,429 | INFO | Password reset requested: deva@universe.com
+2026-06-11 07:31:17,790 | INFO | Password reset completed: deva@universe.com
+2026-06-11 07:58:14,498 | INFO | User registered: manoj@gmail.com
+2026-06-11 09:46:58,249 | INFO | User registered: sravani@gmail.com
+2026-06-11 09:51:56,028 | INFO | Password changed for user id: 3
+2026-06-11 09:52:19,381 | INFO | Password reset requested: manoj@gmail.com
+2026-06-11 09:52:49,542 | INFO | Password reset completed: manoj@gmail.com
+2026-06-11 13:20:36,234 | INFO | User registered: manoj@gmail.com.com
+2026-06-11 13:33:24,946 | INFO | Password changed for user id: 1
+2026-06-11 13:33:51,497 | INFO | Password reset requested: manoj@gmail.com.com
+2026-06-11 13:35:13,163 | INFO | Password reset completed: manoj@gmail.com.com
+2026-06-11 13:39:43,166 | INFO | User registered: ashok@gmail.com
+2026-06-11 15:37:41,819 | INFO | User registered: kondalu@gmail.com
+2026-06-11 17:45:18,743 | INFO | User registered: manoj@gmail.com
+2026-06-11 17:47:52,667 | INFO | Password changed for user id: 1
+2026-06-11 17:48:15,248 | INFO | Password reset requested: manoj@gmail.com
+2026-06-11 17:48:46,535 | INFO | Password reset completed: manoj@gmail.com
+2026-06-11 18:07:18,078 | INFO | User registered: ashok@gmail.com
+2026-06-11 18:14:30,123 | INFO | User registered: subbu@gmail.com
+2026-06-11 18:58:05,762 | INFO | User registered: Deva@universe.com
+2026-06-11 19:01:07,409 | INFO | User registered: Devi@universe.com
+2026-06-11 19:05:33,608 | INFO | User registered: manoj@gmail.com
+2026-06-11 19:16:44,112 | INFO | User registered: shiva@universe.com
+2026-06-11 19:18:42,239 | INFO | Password changed for user id: 4
+2026-06-11 19:19:07,106 | INFO | Password reset requested: shiva@universe.com
+2026-06-11 19:19:41,025 | INFO | Password reset completed: shiva@universe.com
+2026-06-11 19:35:16,972 | INFO | User registered: manoj@gmail.com
+2026-06-11 19:39:48,928 | INFO | User registered: deva@universe.com
+2026-06-11 19:48:23,992 | INFO | User registered: devi@universe.com
+2026-06-11 19:50:07,984 | INFO | Password changed for user id: 3
+2026-06-11 19:50:30,511 | INFO | Password reset requested: devi@universe.com
+2026-06-11 19:51:01,354 | INFO | Password reset completed: devi@universe.com
+2026-06-11 20:26:36,903 | INFO | User registered: deva@universe.com
+2026-06-11 20:29:01,119 | INFO | User registered: manoj@gmail.com
+2026-06-11 20:35:42,035 | INFO | User registered: devi@universe.com
+2026-06-11 20:37:30,864 | INFO | Password changed for user id: 3
+2026-06-11 20:37:54,594 | INFO | Password reset requested: devi@universe.com
+2026-06-11 20:38:35,645 | INFO | Password reset completed: devi@universe.com
+2026-06-11 21:30:29,930 | INFO | User registered: sunil@gmail.com
